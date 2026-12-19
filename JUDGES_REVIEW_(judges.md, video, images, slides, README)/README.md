@@ -65,6 +65,10 @@ A producer can join in about 30 seconds.
 
 <!-- On GitHub: edit this file and drag Discover-Al-Dhafra-Preview.mp4 onto this line -->
 
+
+https://github.com/user-attachments/assets/1a648642-28b6-4f0c-85b9-295bbbd7930d
+
+
 ### Check it yourself in 5 minutes
 
 | # | Do this on the live site | What you should see working |
