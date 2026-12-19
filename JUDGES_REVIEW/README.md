@@ -10,6 +10,12 @@ A full-stack web app (frontend and Vercel serverless API) for mobile and desktop
 
 🔗 **Live demo:** https://discover-al-dhafra-xi.vercel.app/
 
+<!-- On GitHub: edit this file and drag Discover-Al-Dhafra-Preview.mp4 onto this line -->
+
+
+https://github.com/user-attachments/assets/485f4952-3508-4b92-8edf-62965d77a553
+
+
 ---
 
 ## The problem
