@@ -16,6 +16,10 @@ Discover Al Dhafra is a software product with no custom hardware. It runs in any
 
 <!-- On GitHub: edit this file and drag Discover-Al-Dhafra-Preview.mp4 onto this line -->
 
+
+https://github.com/user-attachments/assets/a7f66b7d-9b51-468a-9773-b827d8bfc223
+
+
 ### Check it yourself in 5 minutes
 
 | # | Do this on the live site | What you should see working |
